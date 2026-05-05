@@ -148,7 +148,7 @@ let highlightedPlayers = [
 let highlightedNicks = [
   "cool down",
   "luczi",
-  "Tinky Winky",
+  "tinky winky",
 ]
 
 async function displayPlayers() {
